@@ -10,3 +10,5 @@ num2 = float(input("Enter second number: "))
 
 print("Addition:", add(num1, num2))
 print("Subtraction:", subtract(num1, num2))
+def multiply(a, b):
+    return a * b
