@@ -12,3 +12,7 @@ print("Addition:", add(num1, num2))
 print("Subtraction:", subtract(num1, num2))
 def multiply(a, b):
     return a * b
+def divide(a, b):
+    if b != 0:
+        return a / b
+    return "Cannot divide by zero"
