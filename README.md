@@ -25,6 +25,8 @@ Python
 \## Created for
 
 CS 181L - Application of ICT Lab
-
+## Additional Features
+- Multiplication
+- Division
 
 
