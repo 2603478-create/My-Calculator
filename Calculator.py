@@ -16,3 +16,4 @@ def divide(a, b):
     if b != 0:
         return a / b
     return "Cannot divide by zero"
+print("Thank you for using My Calculator!")
